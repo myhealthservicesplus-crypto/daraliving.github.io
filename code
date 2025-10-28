@@ -1,0 +1,107 @@
+
+/*
+Theme Name: Daraliving
+Author: Your Name
+Description: A community village theme with demo content
+Version: 1.0
+*/
+body { font-family: Arial, sans-serif; background: #f9f9f9; color: #333; }
+header, footer { background: #6a1b9a; color: white; padding: 20px; text-align: center; }
+.hero { background: #d1c4e9; padding: 40px; text-align: center; }
+.units, .gallery, .services, .map, .events, .contact { padding: 20px; margin: 20px; background: white; border-radius: 8px; }
+img { max-width: 100%; height: auto; border-radius: 8px; }
+form input, form textarea { width: 100%; margin-bottom: 10px; padding: 8px; }
+form button { background: #6a1b9a; color: white; padding: 10px 20px; border: none; }
+
+<?php
+function daraliving_enqueue_styles() {
+    wp_enqueue_style('daraliving-style', get_stylesheet_uri());
+}
+add_action('wp_enqueue_scripts', 'daraliving_enqueue_styles');
+?>
+
+<!DOCTYPE html>
+<html <?php language_attributes(); ?>>
+<head>
+    <meta charset='<?php bloginfo('charset'); ?>'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+   Our Homes</h3>
+        <p>Modern 2-bedroom units designed for comfort and accessibility.</p>
+        <?php echo get_template_directory_uri(); ?>/images/placeholder.jpg
+    </section>
+    <section class='gallery'>
+        <h3>Outdoor Gallery</h3>
+        <p>Beautiful landscaped gardens and walking paths.</p>
+        <?php echo get_template_directory_uri(); ?>/images/placeholder.jpg
+    </section>
+    <section class='services'>
+        <h3>Services</h3>
+        <p>NDIS support, wellness programs, and community care.</p>
+    </section>
+    <section class='map'>
+        <h3>Community Map</h3>
+        <p>Interactive layout of our village homes and outdoor areas.</p>
+        <?php echo get_template_directory_uri(); ?>/images/placeholder.jpg
+    </section>
+    <section class='events'>
+        <h3>Upcoming Events</h3>
+        <ul>
+            <li>Weekly Yoga - Every Monday</li>
+            <li>Gardening Club - Wednesdays</li>
+            <li>Community BBQ - First Saturday of the month</li>
+        </ul>
+    </section>
+    <section class='contact'>
+        <h3>Contact Us</h3>
+        <form>
+            <input type='text' placeholder='Your Name'>
+            <input type='email' placeholder='Your Email'>
+            <textarea placeholder='Your Message'></textarea>
+            <button type='submit'>Send</button>
+        </form>
+    </section>
+</main>
+<?php get_footer(); ?>
+
+<!DOCTYPE html>
+<html <?php language_attributes(); ?>>
+<head>
+    <meta charset='<?php bloginfo('charset'); ?>'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+   Our Homes</h3>
+        <p>Modern 2-bedroom units designed for comfort and accessibility.</p>
+        <?php echo get_template_directory_uri(); ?>/images/placeholder.jpg
+    </section>
+    <section class='gallery'>
+        <h3>Outdoor Gallery</h3>
+        <p>Beautiful landscaped gardens and walking paths.</p>
+        <?php echo get_template_directory_uri(); ?>/images/placeholder.jpg
+    </section>
+    <section class='services'>
+        <h3>Services</h3>
+        <p>NDIS support, wellness programs, and community care.</p>
+    </section>
+    <section class='map'>
+        <h3>Community Map</h3>
+        <p>Interactive layout of our village homes and outdoor areas.</p>
+        <?php echo get_template_directory_uri(); ?>/images/placeholder.jpg
+    </section>
+    <section class='events'>
+        <h3>Upcoming Events</h3>
+        <ul>
+            <li>Weekly Yoga - Every Monday</li>
+            <li>Gardening Club - Wednesdays</li>
+            <li>Community BBQ - First Saturday of the month</li>
+        </ul>
+    </section>
+    <section class='contact'>
+        <h3>Contact Us</h3>
+        <form>
+            <input type='text' placeholder='Your Name'>
+            <input type='email' placeholder='Your Email'>
+            <textarea placeholder='Your Message'></textarea>
+            <button type='submit'>Send</button>
+        </form>
+    </section>
+</main>
+<?php get_footer(); ?>
